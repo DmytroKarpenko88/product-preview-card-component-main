@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+@import 'tailwindcss';
+
+@theme {
+  --font-Montserrat: 'Montserrat', sans-serif;
+  --font-Fraunces: 'Fraunces', sans-serif;
+
+  --color-white: hsl(0, 0%, 100%);
+  --color-black: hsl(212, 21%, 14%);
+  --color-cream: hsl(30, 38%, 92%);
+  --color-green-500: hsl(158, 36%, 37%);
+  --color-green-700: hsl(158, 42%, 18%);
+  --color-text: #7e8188;
+
+  /* --radius-card-radius: 10px; */
+  /* --radius-img-radius: 10px; */
+
+  /* --text-base: 14px; */
+
+  /* --tracking-custom: 0.01em; */
+
+  /* --leading-150: 1.5;
+
+  --spacing-300: 24px;
+  --spacing-150: 12px;
+  --spacing-100: 8px;
+  --spacing-50: 4px;
+
+  --shadow-card-shadow: 8px 8px 0 0 #000; */
+
+  --breakpoint-xs: 375px;
+  --breakpoint-xl: 1440px;
+}

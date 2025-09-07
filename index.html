@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="stylesheet" href="./dist/output.css" />
+    <title>Frontend Mentor | Product preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="font-Montserrat text-sm text-text bg-cream">
+    <main class="flex items-center justify-center xl:min-h-screen">
+      <section>
+        <div
+          class="max-w-[350px] my-20 xl:my-0 bg-white rounded-lg overflow-hidden xl:flex xl:max-w-[600px]"
+        >
+          <div class="xl:w-1/2">
+            <picture>
+              <source
+                srcset="./images/image-product-desktop.jpg"
+                media="(min-width:1440px)"
+              />
+              <img
+                src="./images/image-product-mobile.jpg"
+                alt="image-product"
+                class="w-full h-full object-cover"
+              />
+            </picture>
+          </div>
+          <div class="py-[30px] px-8 xl:w-1/2">
+            <p class="font-medium uppercase tracking-[0.25em]">Perfume</p>
+            <h1
+              class="font-Fraunces font-bold text-[32px] text-black leading-8 mt-[22px] xl:mt-[18px]"
+            >
+              Gabrielle Essence Eau De Parfum
+            </h1>
+            <p
+              class="tracking-[0.01em] mt-[23px] xl:mt-[25px] leading-[22px] xl:leading-[23px]"
+            >
+              A floral, solar and voluptuous interpretation composed by Olivier
+              Polge, Perfumer-Creator for the House of CHANEL.
+            </p>
+            <p
+              class="text-green-500 font-Fraunces font-bold text-[32px] mt-[18px] xl:mt-[21px] items-center flex"
+            >
+              $149.99<span
+                class="text-text font-Montserrat font-medium text-xs tracking-wider ml-4 xl:ml-5 line-through"
+                >$169.99</span
+              >
+            </p>
+            <button
+              class="bg-green-500 mt-[16px] xl:mt-[23px] text-white font-bold flex items-center justify-center w-full h-[50px] xl:h-[48px] rounded-lg gap-[10px]"
+            >
+              <span><img src="./images/icon-cart.svg" alt="icon-cart" /></span>
+              <span>Add to Cart</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-full text-center mt-7 pb-3 text-xs text-gray-400">
+      <div class="attribution">
+        Challenge by
+        <a
+          href="https://www.frontendmentor.io?ref=challenge"
+          target="_blank"
+          class="text-blue-400 underline"
+          >Frontend Mentor</a
+        >. Coded by
+        <a
+          href="https://github.com/DmytroKarpenko88"
+          class="text-blue-400 underline"
+          >Dmytro Karpenko</a
+        >.
+      </div>
+    </footer>
+  </body>
+</html>
